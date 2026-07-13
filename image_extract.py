@@ -1,4 +1,3 @@
-
 # # ########################################Folder wise Extraction################
 # # """
 # # ALL-IN-ONE extractor for the HRSG control narrative (.docx):
@@ -1978,7 +1977,7 @@ def write_spec_jsons(doc, wanted, out_root):
 def main(doc_path=None, output_dir=None, target_section=None,
          image_name=None, text_name=None, xlsx_name=None,
          png_scale=None, extract_diagram_image=None,
-         extract_reference_images=None, pin_map=None):
+         do_extract_reference_images=None, pin_map=None):
     """
     Run the full extraction pipeline.
 
@@ -2007,7 +2006,7 @@ def main(doc_path=None, output_dir=None, target_section=None,
     xlsx_name : str               — filename for the combined Excel output
     png_scale : int              — EMF->PNG export scale factor
     extract_diagram_image : bool — whether to export the section diagram
-    extract_reference_images : bool — whether to export per-pin images
+    do_extract_reference_images : bool — whether to export per-pin images
     pin_map : dict                — label -> MarkVIe pin name overrides
     """
     global DOC_PATH, OUTPUT_DIR, TARGET_SECTION, IMAGE_NAME, TEXT_NAME
@@ -2030,8 +2029,8 @@ def main(doc_path=None, output_dir=None, target_section=None,
         PNG_SCALE = png_scale
     if extract_diagram_image is not None:
         EXTRACT_DIAGRAM_IMAGE = extract_diagram_image
-    if extract_reference_images is not None:
-        EXTRACT_REFERENCE_IMAGES = extract_reference_images
+    if do_extract_reference_images is not None:
+        EXTRACT_REFERENCE_IMAGES = do_extract_reference_images
     if pin_map is not None:
         PIN_MAP = pin_map
 
