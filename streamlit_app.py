@@ -101,7 +101,7 @@ if run_clicked and uploaded_file is not None:
                 output_dir=str(output_dir),
                 target_section=target_section,
                 extract_diagram_image=extract_diagram_image,
-                extract_reference_images=extract_reference_images,
+                do_extract_reference_images=extract_reference_images,
             )
     except SystemExit as e:
         # main() raises SystemExit on expected failures (e.g. "section
